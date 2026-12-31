@@ -1,0 +1,27 @@
+[package]
+name = "triad-lab"
+version = "1.21.0"
+edition = "2021"
+build = "build.rs"
+
+[build-dependencies]
+cc = "1"
+tauri-build = "2"
+
+[dependencies]
+tauri = { version = "2", features = ["custom-protocol"] }
+windows = { version = "0.61.3", features = ["Win32_Media_Audio","Win32_System_Com_StructuredStorage","Win32_System_Variant"] }
+
+[profile.release]
+strip = true
+
+
+
+
+
+
+
+
+
+
+
